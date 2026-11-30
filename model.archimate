@@ -1611,7 +1611,7 @@ ${set:Reference:ArchiFabric}</content>
             </child>
           </child>
           <child xsi:type="archimate:Group" id="id-7f7d71f2ca55473cb6410988771fb5c3" name="&lt;parameters>" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64">
-            <bounds y="240" width="337" height="529"/>
+            <bounds y="240" width="337" height="505"/>
             <feature name="lineStyle" value="3"/>
             <sourceConnection id="id-8475ba2a01734ccaaf5d11c3660bd9e3" lineWidth="2" lineColor="#1a5fb4" source="id-7f7d71f2ca55473cb6410988771fb5c3" target="id-2ae534f0260f417abd697653bc5dca90" type="1"/>
             <child xsi:type="archimate:Note" id="id-4f207d601036482c93eed2e3ffd6de1c" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
@@ -1662,36 +1662,28 @@ ${set:Reference:ArchiFabric}</content>
               <bounds x="12" y="360" width="85" height="25"/>
               <content>select=</content>
             </child>
-            <child xsi:type="archimate:Note" id="id-07e95a4b1dd442e88f4183b1fa60da15" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
+            <child xsi:type="archimate:Note" id="id-64a106bb26274f3787de05cb4c2590ca" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
               <bounds x="96" y="396" width="237" height="25"/>
               <content>&lt;select pattern></content>
             </child>
-            <child xsi:type="archimate:Note" id="id-c308619bf26c465b8a86ac16a789b7b8" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="4" alpha="0" borderType="2">
-              <bounds x="12" y="396" width="85" height="25"/>
-              <content>colSelect=</content>
-            </child>
-            <child xsi:type="archimate:Note" id="id-64a106bb26274f3787de05cb4c2590ca" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
-              <bounds x="96" y="432" width="237" height="25"/>
-              <content>&lt;select pattern></content>
-            </child>
             <child xsi:type="archimate:Note" id="id-ecc3f5b695d344e59a75a0c723d263ec" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="4" alpha="0" borderType="2">
-              <bounds x="12" y="432" width="85" height="25"/>
+              <bounds x="12" y="396" width="85" height="25"/>
               <content>rowSelect=</content>
             </child>
             <child xsi:type="archimate:Note" id="id-e61aba3ccae148239b9439a2ce002678" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
-              <bounds x="96" y="468" width="237" height="25"/>
+              <bounds x="96" y="432" width="237" height="25"/>
               <content>&lt;select pattern></content>
             </child>
             <child xsi:type="archimate:Note" id="id-09f6100cb71e41419bbe7025d60d6c8e" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="4" alpha="0" borderType="2">
-              <bounds x="12" y="468" width="85" height="25"/>
+              <bounds x="12" y="432" width="85" height="25"/>
               <content>colSelect=</content>
             </child>
             <child xsi:type="archimate:Note" id="id-8c302ab6b93045b1921556abd4973637" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
-              <bounds x="96" y="504" width="237" height="25"/>
+              <bounds x="96" y="468" width="237" height="25"/>
               <content>{strict | loosely}</content>
             </child>
             <child xsi:type="archimate:Note" id="id-0759db2dc4d944188012571f3b3d2cb6" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="4" alpha="0" borderType="2">
-              <bounds y="504" width="97" height="25"/>
+              <bounds y="468" width="97" height="25"/>
               <content>specialization=</content>
             </child>
             <child xsi:type="archimate:Note" id="id-53f3f625abdf4e57abd71f4724752664" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
@@ -2866,7 +2858,6 @@ ArchiFabric is proudly developed and maintained by **Optiprise**, driven by the 
 ${set:imageQuality:2}
 </documentation>
         </child>
-        <documentation>&lt;&lt;Test>></documentation>
       </element>
       <element xsi:type="archimate:ArchimateDiagramModel" name="Artifacts" id="id-589357f49592435784f007f66f47de4e">
         <child xsi:type="archimate:Group" id="id-b2bf5ee0c2b04262885c2d6ffc739407" name="Section" textAlignment="1">
@@ -2971,13 +2962,19 @@ ${set:imageQuality:2}
             </child>
           </child>
           <child xsi:type="archimate:Group" id="id-b6ff7f002c39441a97780435aabd8f4f" name="Section" textAlignment="1">
-            <bounds y="648" width="400" height="85"/>
+            <bounds y="648" width="400" height="133"/>
             <feature name="labelExpression" value="Matrix Artifact"/>
             <child xsi:type="archimate:DiagramModelReference" id="id-3871d6f429c44a5b9a446c747a6e38a6" model="id-5fe401ed6e28457fa0c2234c1a085fda">
-              <bounds y="24" width="145" height="49"/>
+              <bounds y="24" width="145" height="73"/>
             </child>
             <child xsi:type="archimate:DiagramModelReference" id="id-a6baa9a616db42469e28c93b98bb4c35" model="id-d0e5a6fe28374b7ab23841f6d3511e2d">
               <bounds x="144" y="24" width="253" height="25"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-74e6f4c05be0403f882387355c307213" model="id-6ffc31b5722d48068543328a4f5d839e">
+              <bounds x="144" y="48" width="253" height="25"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-4d5b07f474c34e4d9f3b80589193452a" model="id-09310b7f40d040d9aa31a4880887774c">
+              <bounds x="144" y="72" width="253" height="25"/>
             </child>
           </child>
           <child xsi:type="archimate:Group" id="id-021349ba67994965b354978d99269426" name="Section" textAlignment="1">
@@ -4635,7 +4632,7 @@ Understanding this layout will make the logic behind the **Catalog** and **Relat
             <child xsi:type="archimate:DiagramModelReference" id="id-c395820c3f1d4d36bff41cbfd4d246a0" model="id-09310b7f40d040d9aa31a4880887774c">
               <bounds y="132" width="110" height="35"/>
             </child>
-            <child xsi:type="archimate:DiagramModelReference" id="id-cbe1f194864a4456a832bb0385c3286f" model="id-f7fb35a47e194a739480d42a82e2568d">
+            <child xsi:type="archimate:DiagramModelReference" id="id-fedcd171e191448ea052972d6080d543" model="id-6ffc31b5722d48068543328a4f5d839e">
               <bounds x="109" y="132" width="291" height="35"/>
             </child>
             <documentation>${set:Leads:Customer}</documentation>
@@ -5500,16 +5497,17 @@ When the document is generated, the table will now receive a neatly structured c
 1. **Create the Template View:** In your *Tutorial* folder, create a new ArchiMate View and name it `Impact Matrix Artifact`.
 2. **Add the Matrix Artifact:** Drag a Group element onto the canvas. In the Properties panel, set its Name to `Matrix`. If you want the rows and columns to reflect the visual ordering of the source elements on the target canvas, you can append the sorting parameter by naming it `Matrix sort=position`.
 3. **Define Rows and Columns:** Place two ArchiMate elements inside the Matrix group. The spatial arrangement is important here, although less strict than in a Catalog:
-	* The element placed on the **left** defines the **rows**. In our example, place a **Capability** element here and set its Label Expression to `${name}`.
-	* The element placed on the **right** (or above) defines the **columns**. Place an **Assessment** element here and set its Label Expression to `${name}`.
-
+    * The element placed on the **left** defines the **rows**. In our example, place a **Capability** element here and set its Label Expression to `${name}`.
+    * The element placed on the **right** (or above) defines the **columns**. Place an **Assessment** element here and set its Label Expression to `${name}`.
 4. **Model the Relationship:** Draw the specific relationship that you want the matrix to evaluate between the two elements. In this case, draw an **Influence relationship** from the Capability to the Assessment. ArchiFabric will scan the target view for this specific relationship type between these element types.
 5. **Define Cell Content:** To determine what is displayed inside the intersecting cells of the matrix, we use a standard Note element. Place a Note element near the relationship and use a visual connection (not an ArchiMate relationship) to link the Note to the Influence relationship line. Set the Note's Label Expression to `${strength}`.
 
-This configuration instructs ArchiFabric to generate a cross-reference table. The rows will list the extracted Capabilities, the columns will list the Assessments, and the cells where they intersect will display the value of the `${strength}` property from the Influence relationship connecting them.</documentation>
+This configuration instructs ArchiFabric to generate a cross-reference table. The rows will list the extracted Capabilities, the columns will list the Assessments, and the cells where they intersect will display the value of the `${strength}` property from the Influence relationship connecting them.
+
+The resulting output is virtually identical to the table we built earlier in **Relationship Properties and Advanced Tables**, with the key advantage that the Matrix artifact is significantly simpler to define. Furthermore, there are many ways to customize the behavior and scope of a Matrix artifact; for a complete overview of all available options and parameters, please refer to the **Matrix Artifact** reference in Chapter 5.</documentation>
         <property key="Lead" value="Following the catalog structures, we will now introduce the **Matrix Artifact**. While catalogs are excellent for linear lists, complex structures or simple tables, the Matrix artifact is designed to cross-reference two different types of ArchiMate elements against each other in a grid layout."/>
       </element>
-      <element xsi:type="archimate:ArchimateDiagramModel" name="Capability Realization" id="id-09310b7f40d040d9aa31a4880887774c">
+      <element xsi:type="archimate:ArchimateDiagramModel" name="The Capability Realization Matrix" id="id-09310b7f40d040d9aa31a4880887774c">
         <child xsi:type="archimate:Note" id="id-76fcd5227bc841ceba65c0dab7b05588" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
           <bounds x="36" y="132" width="284" height="49"/>
           <feature name="lineStyle" value="3"/>
@@ -5526,7 +5524,7 @@ This configuration instructs ArchiFabric to generate a cross-reference table. Th
           <bounds x="84" y="144" width="232" height="25"/>
           <content>${name}</content>
         </child>
-        <child xsi:type="archimate:Group" id="id-eb81b200c0024c11a0f992696acde22d" name="Matrix sort=position rowScope=model emptyValue=✘" targetConnections="id-07ad220205cc4bfbb703dcef85530379" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="64">
+        <child xsi:type="archimate:Group" id="id-eb81b200c0024c11a0f992696acde22d" name="Matrix sort=position  emptyValue=✘" targetConnections="id-07ad220205cc4bfbb703dcef85530379" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="64">
           <bounds x="420" y="36" width="421" height="205"/>
           <child xsi:type="archimate:Note" id="id-3318101a94af4c32b7b324ae952f2483" targetConnections="id-048be32e4111456b94d37c1c15c796fe" textPosition="1" borderType="1">
             <bounds x="204" y="120" width="133" height="37"/>
@@ -5558,7 +5556,7 @@ This configuration instructs ArchiFabric to generate a cross-reference table. Th
         </child>
         <child xsi:type="archimate:Note" id="id-2d787369e48e4b2e904331d271930cd1" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
           <bounds x="84" y="36" width="232" height="73"/>
-          <content>Matrix sort=position rowScope=model</content>
+          <content>Matrix sort=position  emptyValue=✘</content>
         </child>
         <child xsi:type="archimate:Note" id="id-1b1a57e3e75843429faef8adc9798de5" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
           <bounds x="32" y="192" width="284" height="49"/>
@@ -5591,21 +5589,230 @@ This configuration instructs ArchiFabric to generate a cross-reference table. Th
           <bounds x="80" y="264" width="232" height="25"/>
           <content>✔</content>
         </child>
-        <documentation>For this example, we will continue using the *Business Impact Analysis: Adopting AI* view. We will build a template that maps Business Capabilities against the Assessment.
+        <documentation>With the **Capability Realization Artifact**, we demonstrate how to represent an existing relationship with a checkmark (`✔`) and a missing relationship with a cross (`✘`).
 
 **Creating the Matrix Template:**
 
-1. **Create the Template View:** In your *Tutorial* folder, create a new ArchiMate View and name it `Impact Matrix Artifact`.
-2. **Add the Matrix Artifact:** Drag a Group element onto the canvas. In the Properties panel, set its Name to `Matrix`. If you want the rows and columns to reflect the visual ordering of the source elements on the target canvas, you can append the sorting parameter by naming it `Matrix sort=position`.
-3. **Define Rows and Columns:** Place two ArchiMate elements inside the Matrix group. The spatial arrangement is important here, although less strict than in a Catalog:
-	* The element placed on the **left** defines the **rows**. In our example, place a **Capability** element here and set its Label Expression to `${name}`.
-	* The element placed on the **right** (or above) defines the **columns**. Place an **Assessment** element here and set its Label Expression to `${name}`.
+1. **Create the Template View:** In your *Tutorial* folder, create a new ArchiMate View and name it `Capability Realization Artifact`.
+2. **Add the Matrix Artifact:** Drag a Group element onto the canvas and set its Name to `Matrix`.
+3. **Configure the Parameters:** Extend the Name of the Group with two parameters: `Matrix sort=position emptyValue=✘`.
+    * `sort=position`: Sorts the elements based on their visual position on the canvas.
+    * `emptyValue=✘`: Automatically places an `✘` in every cell where no relationship exists.
+4. **Define Rows and Columns:**
+    * Place a **Capability** element (on the right/above) to define the **columns**.
+    * Place an **Application Component** element (on the left) to define the **rows**.
+    * Use `${name}` as the Label Expression for both elements.
+5. **Model the Relationship:** Draw a **Realization relationship** from the Application Component to the Capability.
+6. **Define Cell Content:** Place a **Note** element below the Capability and to the right of the Application Component. Draw a visual **Connection** between the Realization relationship and this Note. Set the Note's Label Expression to `✔`, instructing ArchiFabric to represent every existing relationship in the matrix with a checkmark.
 
-4. **Model the Relationship:** Draw the specific relationship that you want the matrix to evaluate between the two elements. In this case, draw an **Influence relationship** from the Capability to the Assessment. ArchiFabric will scan the target view for this specific relationship type between these element types.
-5. **Define Cell Content:** To determine what is displayed inside the intersecting cells of the matrix, we use a standard Note element. Place a Note element near the relationship and use a visual connection (not an ArchiMate relationship) to link the Note to the Influence relationship line. Set the Note's Label Expression to `${strength}`.
+With this compact configuration, ArchiFabric generates a clear cross-reference table that immediately highlights which logical applications realize which capabilities, making gaps and overlaps easy to spot.</documentation>
+        <property key="Lead" value="In the previous example, we used a Matrix to extract a specific property from a relationship. However, often you simply want to visualize *whether* a specific relationship exists."/>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Introducing the Capability Realization View" id="id-6ffc31b5722d48068543328a4f5d839e">
+        <child xsi:type="archimate:DiagramObject" id="id-af872c2a84624e6cb74a149a5d6d50dd" targetConnections="id-fd7d1ed41faa44729ae196fa477a253b id-16189f9a1392418a8d47bbc7cfa6858c id-1d826680d0944213a8f439f5b43c697f" font="1|Comfortaa|11.0|0|GTK|1|" lineColor="#1a5fb4" fillColor="#62a0ea" alpha="96" textPosition="1" archimateElement="id-4247a7c8d3a746509f49a623fc194b0c">
+          <bounds x="12" y="12" width="217" height="73"/>
+          <feature name="deriveElementLineColor" value="false"/>
+          <feature name="gradient" value="0"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-fa83743280f04cbf98c135242fdf0ed6" targetConnections="id-1cdffa0d579a4ab694c3faf3b8cc1507 id-23baacdbfe9c4e9eb4928ad359627745 id-77c57125a29f44d8b3ce917ace43847d" font="1|Comfortaa|11.0|0|GTK|1|" lineColor="#1a5fb4" fillColor="#62a0ea" alpha="96" textPosition="1" archimateElement="id-30584da1cf50425aa387c3cc7e051b0a">
+          <bounds x="240" y="12" width="217" height="73"/>
+          <feature name="gradient" value="0"/>
+          <feature name="deriveElementLineColor" value="false"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-afa9f177b6654e278fff59aa15880fd1" targetConnections="id-2fbb1d28b4204a6e9d3f1dfc4cd6655c id-d457b9cd2f4a4b5192b28f522a3e49aa" font="1|Comfortaa|11.0|0|GTK|1|" lineColor="#1a5fb4" fillColor="#62a0ea" alpha="96" textPosition="1" archimateElement="id-89672d9defb746a899f5b4993742dbf5">
+          <bounds x="924" y="12" width="217" height="73"/>
+          <feature name="gradient" value="0"/>
+          <feature name="deriveElementLineColor" value="false"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-d221f1a90b764fc5b8af01961e964cb4" targetConnections="id-e0e69203b6554b389be3afeaca8f485c id-4104dfbdcfa7408a900d49bee471ae7d id-914570b945ca4ebdada0c7f85ef05dfb" font="1|Comfortaa|11.0|0|GTK|1|" lineColor="#1a5fb4" fillColor="#62a0ea" alpha="96" textPosition="1" archimateElement="id-a7c1d2ab54624442b7a8bbd9818444ba">
+          <bounds x="468" y="12" width="217" height="73"/>
+          <feature name="gradient" value="0"/>
+          <feature name="deriveElementLineColor" value="false"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-c4e35b552b3a478a9071f545e312ede1" targetConnections="id-c8e28476031a4d64bb95c2f9ada77d0f id-f73d46ee653b4795ae8f48478faf5b03 id-7a1b9e1fb05a48e18e3631ba29d55931" font="1|Comfortaa|11.0|0|GTK|1|" lineColor="#1a5fb4" fillColor="#62a0ea" alpha="96" textPosition="1" archimateElement="id-387f7e58454e4cf6a5edf8ee72c9f938">
+          <bounds x="696" y="12" width="217" height="73"/>
+          <feature name="gradient" value="0"/>
+          <feature name="deriveElementLineColor" value="false"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-7d38c4c3e15641d2bfd61af72591c80f" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-38e6031ba3e34a96bb79b221e980ddf8">
+          <bounds x="960" y="108" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-d457b9cd2f4a4b5192b28f522a3e49aa" source="id-7d38c4c3e15641d2bfd61af72591c80f" target="id-afa9f177b6654e278fff59aa15880fd1" archimateRelationship="id-ab3e5af7e5994810888b7b06dd7105ed">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="84"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-a5de70c78136410c83756e4111740617" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-661444cb84d448348b2ee3b132f4f44f">
+          <bounds x="48" y="108" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-1d826680d0944213a8f439f5b43c697f" source="id-a5de70c78136410c83756e4111740617" target="id-af872c2a84624e6cb74a149a5d6d50dd" archimateRelationship="id-ede6ebcd8e8b415588429d85a96d50b3">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="84"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-ad4ee30aa27a4efea591fc6735e221fa" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-661444cb84d448348b2ee3b132f4f44f">
+          <bounds x="732" y="108" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-f73d46ee653b4795ae8f48478faf5b03" source="id-ad4ee30aa27a4efea591fc6735e221fa" target="id-c4e35b552b3a478a9071f545e312ede1" archimateRelationship="id-729924f60aa048a8a2767e7b34e6acc0">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="84"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-3d853c2e5f0f4263b04a48c9146f19a1" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-4e5b1d021d2542df93d56c2f6f2144bc">
+          <bounds x="504" y="168" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Service Management&#xA;Platform (ITSM)"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-914570b945ca4ebdada0c7f85ef05dfb" source="id-3d853c2e5f0f4263b04a48c9146f19a1" target="id-d221f1a90b764fc5b8af01961e964cb4" archimateRelationship="id-0ed33552714846f59752cf2ef4b5b4ca">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="144"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-6a8213d5c5d24300a15017648c6e6d33" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-4e5b1d021d2542df93d56c2f6f2144bc">
+          <bounds x="732" y="168" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Service Management&#xA;Platform (ITSM)"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-7a1b9e1fb05a48e18e3631ba29d55931" source="id-6a8213d5c5d24300a15017648c6e6d33" target="id-c4e35b552b3a478a9071f545e312ede1" archimateRelationship="id-e8845564e8bd4335b05c35a42ee71889">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="144"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-01bb17a51b674565a0a017aaa1f58879" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-661444cb84d448348b2ee3b132f4f44f">
+          <bounds x="504" y="108" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-e0e69203b6554b389be3afeaca8f485c" source="id-01bb17a51b674565a0a017aaa1f58879" target="id-d221f1a90b764fc5b8af01961e964cb4" archimateRelationship="id-4efef04f43c44a4a969cae214d555206">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="84"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-5e3567f33ca543b39ad989cee39bbb08" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-4d3a4cd65833469680fda8c00dd14de6">
+          <bounds x="276" y="108" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-77c57125a29f44d8b3ce917ace43847d" source="id-5e3567f33ca543b39ad989cee39bbb08" target="id-fa83743280f04cbf98c135242fdf0ed6" archimateRelationship="id-38a885f823eb4765b16b9035e78b62a9">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="84"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-f6bf9490907244629afc62920231c01f" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-4d3a4cd65833469680fda8c00dd14de6">
+          <bounds x="504" y="227" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-4104dfbdcfa7408a900d49bee471ae7d" source="id-f6bf9490907244629afc62920231c01f" target="id-d221f1a90b764fc5b8af01961e964cb4" archimateRelationship="id-468aaae6c6704d5b841f4fa7d9a6e651">
+            <bendpoint startX="-102" endX="-84" endY="204"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-f2c2223d936c40b192d2560e091cf060" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-a8804ac0453642fe9e4b9b97eb75a491">
+          <bounds x="48" y="168" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Customer Data&#xA;Platform (CDP)"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-fd7d1ed41faa44729ae196fa477a253b" source="id-f2c2223d936c40b192d2560e091cf060" target="id-af872c2a84624e6cb74a149a5d6d50dd" archimateRelationship="id-1d097105ae7140b6a5fa8291ac460173">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="144"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-cba440c3c8484fa1b0fd6c365fb884eb" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-a8804ac0453642fe9e4b9b97eb75a491">
+          <bounds x="960" y="168" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-2fbb1d28b4204a6e9d3f1dfc4cd6655c" source="id-cba440c3c8484fa1b0fd6c365fb884eb" target="id-afa9f177b6654e278fff59aa15880fd1" archimateRelationship="id-dd89c7ff876944179b3dc4edcc880764">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="144"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-3dd93f60c0af4ebabb5e8886f4394f96" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-a8804ac0453642fe9e4b9b97eb75a491">
+          <bounds x="276" y="168" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Customer Data&#xA;Platform (CDP)"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-1cdffa0d579a4ab694c3faf3b8cc1507" source="id-3dd93f60c0af4ebabb5e8886f4394f96" target="id-fa83743280f04cbf98c135242fdf0ed6" archimateRelationship="id-c715269a00154a4680fb44579876dad4">
+            <bendpoint startX="-102" startY="-1" endX="-84" endY="144"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-283d5e6fbf0d4e90b03c697cc9774e56" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-edf1a5df33ac472198ab77a502af9f70">
+          <bounds x="48" y="227" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Agile Planning &amp;&#xA;Issue Tracking Tool"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-16189f9a1392418a8d47bbc7cfa6858c" source="id-283d5e6fbf0d4e90b03c697cc9774e56" target="id-af872c2a84624e6cb74a149a5d6d50dd" archimateRelationship="id-a0f6ab73b70e4398bcb4f806a0a7280e">
+            <bendpoint startX="-102" endX="-84" endY="204"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-da49eb4668e84ff9b5e4cac699213e1f" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-edf1a5df33ac472198ab77a502af9f70">
+          <bounds x="276" y="227" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Agile Planning &amp;&#xA;Issue Tracking Tool"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-23baacdbfe9c4e9eb4928ad359627745" source="id-da49eb4668e84ff9b5e4cac699213e1f" target="id-fa83743280f04cbf98c135242fdf0ed6" archimateRelationship="id-f83b8d5103c546409eb254e5246a4a92">
+            <bendpoint startX="-102" endX="-84" endY="204"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-d7269292051f4058bf5720b40dfd8e20" fontColor="#ffffff" fillColor="#5c5c5c" textPosition="1" archimateElement="id-edf1a5df33ac472198ab77a502af9f70">
+          <bounds x="732" y="227" width="181" height="50"/>
+          <feature name="iconColor" value="#ffffff"/>
+          <feature name="labelExpression" value="Agile Planning &amp;&#xA;Issue Tracking Tool"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-c8e28476031a4d64bb95c2f9ada77d0f" source="id-d7269292051f4058bf5720b40dfd8e20" target="id-c4e35b552b3a478a9071f545e312ede1" archimateRelationship="id-10eefcb7d8d84a5da0e49650ccd88840">
+            <bendpoint startX="-102" endX="-84" endY="204"/>
+          </sourceConnection>
+        </child>
+        <documentation>To demonstrate the more advanced features of the Matrix artifact, we introduce the **Capability Realization** view. This view maps the logical **Application Components** in our architecture to the **Business Capabilities** they support through *Realization* relationships.
 
-This configuration instructs ArchiFabric to generate a cross-reference table. The rows will list the extracted Capabilities, the columns will list the Assessments, and the cells where they intersect will display the value of the `${strength}` property from the Influence relationship connecting them.</documentation>
-        <property key="Lead" value="Following the catalog structures, we will now introduce the **Matrix Artifact**. While catalogs are excellent for linear lists or simple tables, the Matrix artifact is designed to cross-reference two different types of ArchiMate elements against each other in a grid layout."/>
+Because several applications—such as the *Customer Portal*, *Customer Data Platform (CDP)*, and *Agile Planning &amp; Issue Tracking Tool*—realize multiple capabilities simultaneously, this view creates a many-to-many relationship structure. While a diagram is useful for visual inspection, representing these overlapping relationships in a compact cross-reference table makes it much easier to analyze application coverage and dependencies.
+
+In the next section, we will use these realization relationships as the foundation to build a comprehensive capability-to-application matrix.</documentation>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Adding the Capability Matrix" id="id-7a98617222ec41e3a53fd5996146636e">
+        <child xsi:type="archimate:Group" id="id-6ec3d1bd66b145a4938fa29d53e6a512" name="Document" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+          <bounds x="420" y="36" width="400" height="385"/>
+          <feature name="labelExpression" value="My First Document"/>
+          <feature name="lineAlpha" value="64"/>
+          <child xsi:type="archimate:Group" id="id-728dfc45ed304d78aa7730456822ad36" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="60" width="400" height="49"/>
+            <feature name="labelExpression" value="Hello World!"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>**Welcome** to our first ArchiFabric document. This section demonstrates how a _Label Expression_ creates a header, while this text is placed directly beneath it.</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-800a1007f1634fe6b7b6b9a4c0292d57" fontColor="#77767b" alpha="64" model="id-60b077d687d74c32ab234026fe5d1347">
+            <bounds y="144" width="110" height="35"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-1338fd62999e4590a9f7426b65dd14a9" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+            <bounds x="109" y="144" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-d67b9e7da4134bffb8134a7d1ba2a1e6" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="192" width="400" height="85"/>
+            <feature name="labelExpression" value="Value Streams"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-bfbbd350b2c844b4b06c5c9d08a10c18" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+              <bounds x="109" y="36" width="291" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-5013b1752d794f509fcd7db9b3c53b32" alpha="64" model="id-1acc7ae30dac42faa09dc5bc0f0443c6">
+              <bounds y="36" width="110" height="35"/>
+            </child>
+            <documentation>${set:Leads:Customer}</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-39795ed00c574c6985e2969c9f730fe3" targetConnections="id-3e8f8c8514724b338f924bc1c9177e95" model="id-52b98cde381e4852a826666152ec7cbb">
+            <bounds y="288" width="110" height="35"/>
+            <feature name="labelExpression" value="Business Impact Analysis Artifact"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-5818cdb66a4d428c83ffcf9ca082e0d1" targetConnections="id-294fa11c222a49ae84328fb2f886dd26" model="id-e6e5bd385f804fbe93dc1967f1c918e9">
+            <bounds x="109" y="288" width="291" height="35"/>
+          </child>
+        </child>
+        <child xsi:type="archimate:Note" id="id-88d27b1d87d445e0af1280837a16d008" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="30" y="312" width="284" height="49"/>
+          <feature name="lineStyle" value="3"/>
+          <sourceConnection id="id-3e8f8c8514724b338f924bc1c9177e95" lineWidth="2" lineColor="#1a5fb4" source="id-88d27b1d87d445e0af1280837a16d008" target="id-39795ed00c574c6985e2969c9f730fe3" type="1"/>
+        </child>
+        <child xsi:type="archimate:Note" id="id-e2fded58cb684c3685b11df47b35eef9" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="1">
+          <bounds x="42" y="324" width="265" height="25"/>
+          <feature name="lineStyle" value="3"/>
+          <content>Link the Model Structure (artifact)</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-5ec57f88620d432489f6bfc994e2afa5" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="27" y="372" width="284" height="49"/>
+          <feature name="lineStyle" value="3"/>
+          <sourceConnection id="id-294fa11c222a49ae84328fb2f886dd26" lineWidth="2" lineColor="#1a5fb4" source="id-5ec57f88620d432489f6bfc994e2afa5" target="id-5818cdb66a4d428c83ffcf9ca082e0d1" type="1">
+            <bendpoint startX="384" endX="-122" endY="55"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:Note" id="id-f3a30584e41344219bed684b32c58101" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="1">
+          <bounds x="39" y="384" width="265" height="25"/>
+          <feature name="lineStyle" value="3"/>
+          <content>Link the Target Structure</content>
+        </child>
+        <documentation>**Follow these steps to generate the assessment chapter:**
+
+1. Open the view of your main document (`My First Document`).
+2. **Link the Model Structure:** Drag the view of your newly created `Business Impact Analysis Artifact` from the model tree into the empty space at the bottom of your document structure.
+3. **Link the Target Structure:** Drag the `Introducing the Business Impact Analysis View` from the model tree and place it directly next to the recently placed artifact. This combination instructs the engine to push the data from the impact analysis through the table layout.
+4. **Generate the Output:** Save the view and run the ArchiFabric script again.
+
+The resulting PDF document is now enriched with a new chapter. ArchiFabric reads the linked assessment and automatically generates the title and its corresponding documentation, immediately followed by the dynamically built table that neatly and structurally displays the expected impact (strength) per capability.</documentation>
+        <property key="Lead" value="Now that the `Business Impact Analysis Artifact` (Model Structure) and the Business Impact Analysis view (Target Structure) are ready, we can combine them in the main document. This process follows the same intuitive drag-and-drop principle as in the previous chapters."/>
       </element>
     </folder>
     <folder name="Dynamic Label Expressions" id="id-b84260a05dc64bd490c7812b5317608a">
