@@ -2894,7 +2894,7 @@ ${set:imageQuality:2}
       </element>
       <element xsi:type="archimate:ArchimateDiagramModel" name="Working with ArchiFabric" id="id-537f4a565eb5462e9ceff10eaac27339">
         <child xsi:type="archimate:Group" id="id-7d8882387c624fa4b3887ba5477ba034" name="Section" textAlignment="1">
-          <bounds x="48" y="24" width="400" height="1033"/>
+          <bounds x="48" y="24" width="400" height="901"/>
           <feature name="labelExpression" value="Working with ArchiFabric"/>
           <child xsi:type="archimate:Group" id="id-521eaae8fe544e1a93ec5af27b2ab48d" name="Document Artifact" textAlignment="1">
             <bounds y="36" width="400" height="85"/>
@@ -2962,10 +2962,10 @@ ${set:imageQuality:2}
             </child>
           </child>
           <child xsi:type="archimate:Group" id="id-b6ff7f002c39441a97780435aabd8f4f" name="Section" textAlignment="1">
-            <bounds y="648" width="400" height="133"/>
+            <bounds y="636" width="400" height="157"/>
             <feature name="labelExpression" value="Matrix Artifact"/>
             <child xsi:type="archimate:DiagramModelReference" id="id-3871d6f429c44a5b9a446c747a6e38a6" model="id-5fe401ed6e28457fa0c2234c1a085fda">
-              <bounds y="24" width="145" height="73"/>
+              <bounds y="24" width="145" height="121"/>
             </child>
             <child xsi:type="archimate:DiagramModelReference" id="id-a6baa9a616db42469e28c93b98bb4c35" model="id-d0e5a6fe28374b7ab23841f6d3511e2d">
               <bounds x="144" y="24" width="253" height="25"/>
@@ -2976,9 +2976,15 @@ ${set:imageQuality:2}
             <child xsi:type="archimate:DiagramModelReference" id="id-4d5b07f474c34e4d9f3b80589193452a" model="id-09310b7f40d040d9aa31a4880887774c">
               <bounds x="144" y="72" width="253" height="25"/>
             </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-e77ea58f45d742129cc37c73de25ab2f" model="id-7a98617222ec41e3a53fd5996146636e">
+              <bounds x="144" y="96" width="253" height="25"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-f681c82a7c1c449ca6cf629bdadb37d1" model="id-4487f49f3955428fafc74aa35afd1b95">
+              <bounds x="144" y="120" width="253" height="25"/>
+            </child>
           </child>
           <child xsi:type="archimate:Group" id="id-021349ba67994965b354978d99269426" name="Section" textAlignment="1">
-            <bounds y="552" width="400" height="85"/>
+            <bounds y="540" width="400" height="85"/>
             <feature name="labelExpression" value="CSS Artifact"/>
             <child xsi:type="archimate:DiagramModelReference" id="id-f7050154e4134f25b148bd3cd3350044" model="id-5fe401ed6e28457fa0c2234c1a085fda">
               <bounds y="24" width="145" height="49"/>
@@ -2987,6 +2993,19 @@ ${set:imageQuality:2}
               <bounds x="144" y="24" width="253" height="25"/>
             </child>
             <child xsi:type="archimate:DiagramModelReference" id="id-2f223cae485a40ff9d927db8a6282483" model="id-e78fd4cc315e4563bf39a9e23589cb2e">
+              <bounds x="144" y="48" width="253" height="25"/>
+            </child>
+          </child>
+          <child xsi:type="archimate:Group" id="id-56932c32998f401490b2622f7d005b4d" name="Section" textAlignment="1">
+            <bounds y="804" width="400" height="85"/>
+            <feature name="labelExpression" value="TOC Artifact"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-9a0b2d947af54ce1b0796d6d37ade594" model="id-5fe401ed6e28457fa0c2234c1a085fda">
+              <bounds y="24" width="145" height="49"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-5f9d4f80fd6d4b7b87d748f22a07e092" model="id-f81228df7cab4e88b8a10c3f582f44b1">
+              <bounds x="144" y="24" width="253" height="25"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-8017c889600e41c48a4ade5be1704c67" model="id-cc25b63b702c48e68bbed6cec97a8685">
               <bounds x="144" y="48" width="253" height="25"/>
             </child>
           </child>
@@ -4596,8 +4615,8 @@ Understanding this layout will make the logic behind the **Catalog** and **Relat
         <property key="Lead" value="Before we proceed with more advanced ArchiFabric features like Catalogs and Relational Queries, it is helpful to understand the architectural data we are working with."/>
       </element>
       <element xsi:type="archimate:ArchimateDiagramModel" name="== Test ==" id="id-32838aa745744bf0a006c66e1967d03d">
-        <child xsi:type="archimate:Group" id="id-dd0b8083ce884877aa57c42130fa1a49" name="Document" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
-          <bounds x="420" y="36" width="400" height="373"/>
+        <child xsi:type="archimate:Group" id="id-dd0b8083ce884877aa57c42130fa1a49" name="Document dump=html" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+          <bounds x="372" y="48" width="400" height="493"/>
           <feature name="labelExpression" value="My First Document"/>
           <feature name="lineAlpha" value="64"/>
           <child xsi:type="archimate:Group" id="id-a7bd18813500460bb2065c8f50284d61" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
@@ -4623,19 +4642,39 @@ Understanding this layout will make the logic behind the **Catalog** and **Relat
             <child xsi:type="archimate:DiagramModelReference" id="id-e6550f344519454d98ade73b7590730c" model="id-d0e5a6fe28374b7ab23841f6d3511e2d">
               <bounds y="36" width="110" height="35"/>
             </child>
-            <child xsi:type="archimate:DiagramModelReference" id="id-49d2ca4857f64c40a5845a3f4f39d40c" model="id-a184b8b8f7a74d6aaf3ee5e12e168dfe">
-              <bounds y="84" width="110" height="35"/>
-            </child>
-            <child xsi:type="archimate:DiagramModelReference" id="id-dddfdda1484c4059aa259be6284a1ce3" model="id-f7fb35a47e194a739480d42a82e2568d">
-              <bounds x="109" y="84" width="291" height="35"/>
-            </child>
             <child xsi:type="archimate:DiagramModelReference" id="id-c395820c3f1d4d36bff41cbfd4d246a0" model="id-09310b7f40d040d9aa31a4880887774c">
               <bounds y="132" width="110" height="35"/>
             </child>
-            <child xsi:type="archimate:DiagramModelReference" id="id-fedcd171e191448ea052972d6080d543" model="id-6ffc31b5722d48068543328a4f5d839e">
+            <child xsi:type="archimate:DiagramModelReference" id="id-e464223231f443869a9c8fd1d26ceceb" model="id-db2218a2b90e4f359443e80f14325e52">
               <bounds x="109" y="132" width="291" height="35"/>
             </child>
             <documentation>${set:Leads:Customer}</documentation>
+          </child>
+          <child xsi:type="archimate:Group" id="id-303d3dc67a664c8cbcdbe4528a083aab" name="CSS" textAlignment="1">
+            <bounds y="372" width="400" height="73"/>
+            <documentation>/* 1. Verwijder de standaard marges van &lt;p> binnen de hele matrix */
+.matrix-table p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* 2. Zorg dat cellen strak tegen elkaar aansluiten */
+.matrix-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+/* 3. Stel zelf een compacte, gecontroleerde binnenruimte (padding) in */
+.matrix-col-header,
+.matrix-row-header,
+.matrix-cell {
+    padding: 4px 8px;
+}
+
+.matrix-col-header,
+.matrix-row-header {
+    font-size: 0.75em;
+}</documentation>
           </child>
         </child>
         <documentation>By placing our target view (`Deliver Customer Value`) right next to our Catalog template, ArchiFabric will automatically scan the target view, filter out all the Value Streams, and apply the layout we defined in the template to each of them.
@@ -5507,7 +5546,7 @@ This configuration instructs ArchiFabric to generate a cross-reference table. Th
 The resulting output is virtually identical to the table we built earlier in **Relationship Properties and Advanced Tables**, with the key advantage that the Matrix artifact is significantly simpler to define. Furthermore, there are many ways to customize the behavior and scope of a Matrix artifact; for a complete overview of all available options and parameters, please refer to the **Matrix Artifact** reference in Chapter 5.</documentation>
         <property key="Lead" value="Following the catalog structures, we will now introduce the **Matrix Artifact**. While catalogs are excellent for linear lists, complex structures or simple tables, the Matrix artifact is designed to cross-reference two different types of ArchiMate elements against each other in a grid layout."/>
       </element>
-      <element xsi:type="archimate:ArchimateDiagramModel" name="The Capability Realization Matrix" id="id-09310b7f40d040d9aa31a4880887774c">
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Capability Realization Matrix" id="id-09310b7f40d040d9aa31a4880887774c">
         <child xsi:type="archimate:Note" id="id-76fcd5227bc841ceba65c0dab7b05588" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
           <bounds x="36" y="132" width="284" height="49"/>
           <feature name="lineStyle" value="3"/>
@@ -5526,7 +5565,7 @@ The resulting output is virtually identical to the table we built earlier in **R
         </child>
         <child xsi:type="archimate:Group" id="id-eb81b200c0024c11a0f992696acde22d" name="Matrix sort=position  emptyValue=✘" targetConnections="id-07ad220205cc4bfbb703dcef85530379" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="64">
           <bounds x="420" y="36" width="421" height="205"/>
-          <child xsi:type="archimate:Note" id="id-3318101a94af4c32b7b324ae952f2483" targetConnections="id-048be32e4111456b94d37c1c15c796fe" textPosition="1" borderType="1">
+          <child xsi:type="archimate:Note" id="id-3318101a94af4c32b7b324ae952f2483" targetConnections="id-048be32e4111456b94d37c1c15c796fe" borderType="1">
             <bounds x="204" y="120" width="133" height="37"/>
             <feature name="labelExpression" value="✔"/>
             <sourceConnection id="id-690bed142ca640b9802294032b55a569" source="id-3318101a94af4c32b7b324ae952f2483" target="id-86e2351136e14d5bb9f8f543f317b636"/>
@@ -5745,9 +5784,9 @@ Because several applications—such as the *Customer Portal*, *Customer Data Pla
 
 In the next section, we will use these realization relationships as the foundation to build a comprehensive capability-to-application matrix.</documentation>
       </element>
-      <element xsi:type="archimate:ArchimateDiagramModel" name="Adding the Capability Matrix" id="id-7a98617222ec41e3a53fd5996146636e">
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Adding the Capability Realization Matrix" id="id-7a98617222ec41e3a53fd5996146636e">
         <child xsi:type="archimate:Group" id="id-6ec3d1bd66b145a4938fa29d53e6a512" name="Document" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
-          <bounds x="420" y="36" width="400" height="385"/>
+          <bounds x="420" y="36" width="400" height="433"/>
           <feature name="labelExpression" value="My First Document"/>
           <feature name="lineAlpha" value="64"/>
           <child xsi:type="archimate:Group" id="id-728dfc45ed304d78aa7730456822ad36" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
@@ -5766,53 +5805,434 @@ In the next section, we will use these realization relationships as the foundati
             <bounds y="192" width="400" height="85"/>
             <feature name="labelExpression" value="Value Streams"/>
             <feature name="lineAlpha" value="64"/>
-            <child xsi:type="archimate:DiagramModelReference" id="id-bfbbd350b2c844b4b06c5c9d08a10c18" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+            <child xsi:type="archimate:DiagramModelReference" id="id-bfbbd350b2c844b4b06c5c9d08a10c18" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
               <bounds x="109" y="36" width="291" height="35"/>
             </child>
-            <child xsi:type="archimate:DiagramModelReference" id="id-5013b1752d794f509fcd7db9b3c53b32" alpha="64" model="id-1acc7ae30dac42faa09dc5bc0f0443c6">
+            <child xsi:type="archimate:DiagramModelReference" id="id-5013b1752d794f509fcd7db9b3c53b32" fontColor="#77767b" alpha="64" model="id-1acc7ae30dac42faa09dc5bc0f0443c6">
               <bounds y="36" width="110" height="35"/>
             </child>
             <documentation>${set:Leads:Customer}</documentation>
           </child>
-          <child xsi:type="archimate:DiagramModelReference" id="id-39795ed00c574c6985e2969c9f730fe3" targetConnections="id-3e8f8c8514724b338f924bc1c9177e95" model="id-52b98cde381e4852a826666152ec7cbb">
+          <child xsi:type="archimate:DiagramModelReference" id="id-39795ed00c574c6985e2969c9f730fe3" fontColor="#77767b" alpha="64" model="id-52b98cde381e4852a826666152ec7cbb">
             <bounds y="288" width="110" height="35"/>
             <feature name="labelExpression" value="Business Impact Analysis Artifact"/>
           </child>
-          <child xsi:type="archimate:DiagramModelReference" id="id-5818cdb66a4d428c83ffcf9ca082e0d1" targetConnections="id-294fa11c222a49ae84328fb2f886dd26" model="id-e6e5bd385f804fbe93dc1967f1c918e9">
+          <child xsi:type="archimate:DiagramModelReference" id="id-5818cdb66a4d428c83ffcf9ca082e0d1" fontColor="#77767b" alpha="64" model="id-e6e5bd385f804fbe93dc1967f1c918e9">
             <bounds x="109" y="288" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-d1788af228064ee79ce3ba5df0d5e360" name="Section" textAlignment="1">
+            <bounds y="336" width="400" height="73"/>
+            <feature name="labelExpression" value="Capability Realization"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-0a24112ca88242fda0c278823abcfd97" targetConnections="id-3e8f8c8514724b338f924bc1c9177e95" model="id-09310b7f40d040d9aa31a4880887774c">
+              <bounds y="24" width="110" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-d5db06d354d2433081f4d1481de49dc1" targetConnections="id-294fa11c222a49ae84328fb2f886dd26" model="id-db2218a2b90e4f359443e80f14325e52">
+              <bounds x="108" y="24" width="291" height="35"/>
+            </child>
           </child>
         </child>
         <child xsi:type="archimate:Note" id="id-88d27b1d87d445e0af1280837a16d008" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
-          <bounds x="30" y="312" width="284" height="49"/>
+          <bounds x="24" y="372" width="284" height="49"/>
           <feature name="lineStyle" value="3"/>
-          <sourceConnection id="id-3e8f8c8514724b338f924bc1c9177e95" lineWidth="2" lineColor="#1a5fb4" source="id-88d27b1d87d445e0af1280837a16d008" target="id-39795ed00c574c6985e2969c9f730fe3" type="1"/>
+          <sourceConnection id="id-3e8f8c8514724b338f924bc1c9177e95" lineWidth="2" lineColor="#1a5fb4" source="id-88d27b1d87d445e0af1280837a16d008" target="id-0a24112ca88242fda0c278823abcfd97" type="1"/>
         </child>
         <child xsi:type="archimate:Note" id="id-e2fded58cb684c3685b11df47b35eef9" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="1">
-          <bounds x="42" y="324" width="265" height="25"/>
+          <bounds x="36" y="384" width="265" height="25"/>
           <feature name="lineStyle" value="3"/>
           <content>Link the Model Structure (artifact)</content>
         </child>
         <child xsi:type="archimate:Note" id="id-5ec57f88620d432489f6bfc994e2afa5" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
-          <bounds x="27" y="372" width="284" height="49"/>
+          <bounds x="27" y="432" width="284" height="49"/>
           <feature name="lineStyle" value="3"/>
-          <sourceConnection id="id-294fa11c222a49ae84328fb2f886dd26" lineWidth="2" lineColor="#1a5fb4" source="id-5ec57f88620d432489f6bfc994e2afa5" target="id-5818cdb66a4d428c83ffcf9ca082e0d1" type="1">
+          <sourceConnection id="id-294fa11c222a49ae84328fb2f886dd26" lineWidth="2" lineColor="#1a5fb4" source="id-5ec57f88620d432489f6bfc994e2afa5" target="id-d5db06d354d2433081f4d1481de49dc1" type="1">
             <bendpoint startX="384" endX="-122" endY="55"/>
           </sourceConnection>
         </child>
         <child xsi:type="archimate:Note" id="id-f3a30584e41344219bed684b32c58101" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="1">
-          <bounds x="39" y="384" width="265" height="25"/>
+          <bounds x="39" y="444" width="265" height="25"/>
           <feature name="lineStyle" value="3"/>
           <content>Link the Target Structure</content>
         </child>
-        <documentation>**Follow these steps to generate the assessment chapter:**
+        <documentation>Because this target view contains both the business capabilities and the realizing application components, ArchiFabric immediately has all the necessary data to construct the cross-reference table. This process follows the exact same intuitive drag-and-drop principle as in the previous chapters.
+
+**Follow these steps to add the Capability Matrix to your document:**
 
 1. Open the view of your main document (`My First Document`).
-2. **Link the Model Structure:** Drag the view of your newly created `Business Impact Analysis Artifact` from the model tree into the empty space at the bottom of your document structure.
-3. **Link the Target Structure:** Drag the `Introducing the Business Impact Analysis View` from the model tree and place it directly next to the recently placed artifact. This combination instructs the engine to push the data from the impact analysis through the table layout.
+2. **Create a New Section:** Drag a new `Group` to the bottom of your document structure, set its *Name* to `Section`, and its *Label Expression* to `Capability Realization`.
+3. **Link the Model Structure:** Drag the view of your newly created `Capability Realization Artifact` from the model tree into this new section.
+4. **Link the Target Structure:** Drag the `Introducing the Capability Realization View` from the model tree and place it directly next to the artifact. This combination instructs the engine to pass the applications and capabilities from the view through the matrix template.
+5. **Generate the Output:** Save the view and run the ArchiFabric script again.
+
+The resulting PDF document is now enriched with a compact and clear matrix. ArchiFabric reads the linked view and maps all logical applications against the business capabilities, automatically marking existing realization relationships with a checkmark (`✔`) and missing relationships with a cross (`✘`).</documentation>
+        <property key="Lead" value="Now that the `Capability Realization Artifact` (Model Structure) and the `Capability Realization` view (Target Structure) are ready, we can combine both components in the main document."/>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Styling the Matrix with CSS" id="id-4487f49f3955428fafc74aa35afd1b95">
+        <child xsi:type="archimate:Group" id="id-07c3d61df14f4b37ae0d47b00bf6c4c9" name="Document" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+          <bounds x="420" y="36" width="400" height="553"/>
+          <feature name="labelExpression" value="My First Document"/>
+          <feature name="lineAlpha" value="64"/>
+          <child xsi:type="archimate:Group" id="id-ae61354a6cd34fd8bab95edc5282e245" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="60" width="400" height="49"/>
+            <feature name="labelExpression" value="Hello World!"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>**Welcome** to our first ArchiFabric document. This section demonstrates how a _Label Expression_ creates a header, while this text is placed directly beneath it.</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-36bd747402de4f25b00aa0a2a9ebcf0b" fontColor="#77767b" alpha="64" model="id-60b077d687d74c32ab234026fe5d1347">
+            <bounds y="144" width="110" height="35"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-4eb07b4191f4423ca9872122ceb5aebd" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+            <bounds x="109" y="144" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-d214ff952f5042048b9c8fc78f066688" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="192" width="400" height="85"/>
+            <feature name="labelExpression" value="Value Streams"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-d7585024fd6d4d32a00f650776a514c0" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+              <bounds x="109" y="36" width="291" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-80dcfb56d3394841a1bd8ab2ba462d77" fontColor="#77767b" alpha="64" model="id-1acc7ae30dac42faa09dc5bc0f0443c6">
+              <bounds y="36" width="110" height="35"/>
+            </child>
+            <documentation>${set:Leads:Customer}</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-a6dbd2e46abc49069d62bfff12632138" fontColor="#77767b" alpha="64" model="id-52b98cde381e4852a826666152ec7cbb">
+            <bounds y="288" width="110" height="35"/>
+            <feature name="labelExpression" value="Business Impact Analysis Artifact"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-d67e83e6469649aeab80138ef5842bd9" fontColor="#77767b" alpha="64" model="id-e6e5bd385f804fbe93dc1967f1c918e9">
+            <bounds x="109" y="288" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-ed7e5a6e78174f48bbde740752d14801" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="336" width="400" height="73"/>
+            <feature name="labelExpression" value="Capability Realization"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-83df149565f94e238cbe99d409ee56ac" fontColor="#77767b" alpha="64" model="id-09310b7f40d040d9aa31a4880887774c">
+              <bounds y="24" width="110" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-1c928fb95ca94c158c2b342724faa497" fontColor="#77767b" alpha="64" model="id-db2218a2b90e4f359443e80f14325e52">
+              <bounds x="108" y="24" width="291" height="35"/>
+            </child>
+          </child>
+          <child xsi:type="archimate:Group" id="id-7070d51421104469a87aaee492d11912" name="CSS" targetConnections="id-8fa0551519414799873040ea1dae711d id-8f2f32504a4142aca501079f1761d0d2" textAlignment="1">
+            <bounds y="420" width="400" height="85"/>
+            <documentation>.catalog-cell p {
+    margin-top: 0;
+    margin-bottom: 0;
+}</documentation>
+          </child>
+        </child>
+        <child xsi:type="archimate:Note" id="id-6ae49711595f4c37bba044b3d2082fe1" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="36" y="276" width="284" height="313"/>
+          <feature name="lineStyle" value="3"/>
+        </child>
+        <child xsi:type="archimate:Note" id="id-88af2995341d4348ae6f7a94e085990d" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="2">
+          <bounds x="40" y="288" width="120" height="25"/>
+          <content>Documentation:</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-3c99800bf3fa4774b45bdaf9894c1552" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
+          <bounds x="160" y="288" width="156" height="289"/>
+          <sourceConnection id="id-8f2f32504a4142aca501079f1761d0d2" lineWidth="2" lineColor="#1a5fb4" source="id-3c99800bf3fa4774b45bdaf9894c1552" target="id-7070d51421104469a87aaee492d11912" type="1"/>
+          <content>.matrix-table p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.matrix-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.matrix-col-header,
+.matrix-row-header,
+.matrix-cell {
+    padding: 4px 8px;
+}
+
+.matrix-col-header,
+.matrix-row-header {
+    font-size: 0.75em;
+}</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-5fe8956328af43628ecbe69375afbff3" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="36" y="216" width="284" height="49"/>
+          <feature name="lineStyle" value="3"/>
+          <sourceConnection id="id-8fa0551519414799873040ea1dae711d" lineWidth="2" lineColor="#1a5fb4" source="id-5fe8956328af43628ecbe69375afbff3" target="id-7070d51421104469a87aaee492d11912" type="1">
+            <bendpoint startX="206" endX="-236" endY="-258"/>
+            <bendpoint startX="206" startY="228" endX="-236" endY="-30"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:Note" id="id-f11ab42fb86a41fb8211af0ef1b38a5c" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="2">
+          <bounds x="40" y="228" width="120" height="25"/>
+          <content>Name:</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-6a0511d6805f4a04b0feb55928b2fa5f" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
+          <bounds x="160" y="228" width="156" height="25"/>
+          <content>CSS</content>
+        </child>
+        <documentation>In an earlier chapter, we placed a CSS Artifact directly inside a specific template. However, ArchiFabric gives you the flexibility to add a CSS Artifact **anywhere** in your document structure—for example, directly inside your main document (`My First Document`), right below the `Capability Realization` section.
+
+**A note on positioning:** Because all CSS Artifacts are ultimately combined into the document's stylesheet (and CSS follows the *cascading* principle, meaning later rules can override earlier ones), it is important to position your CSS Artifacts carefully and consistently. As a best practice, place global styles centrally (such as at the top or bottom of your main document) and keep template-specific styles inside their respective artifacts to maintain a clear overview.
+
+**Follow these steps to make the Matrix more compact:**
+
+1. Open the view of your main document (`My First Document`).
+2. **Add the CSS Artifact:** Drag a new `Group` element to the bottom of your document structure, directly below the `Capability Realization` section.
+3. **Configure the Name:** In the *Properties* panel, set the *Name* of this group to `CSS`.
+4. **Add the CSS Rules:** In the *Documentation* field of the CSS Artifact, add the following code:
+
+```css
+.matrix-table p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.matrix-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.matrix-col-header,
+.matrix-row-header,
+.matrix-cell {
+    padding: 4px 8px;
+}
+
+.matrix-col-header,
+.matrix-row-header {
+    font-size: 0.75em;
+}
+
+```
+
+5. **Generate the Output:** Save the view and run the ArchiFabric script again.
+
+**What do these rules do?**
+
+* **`.matrix-table p`**: Removes the default top and bottom margins of all paragraphs inside the matrix, eliminating the excessive vertical whitespace between rows.
+* **`.matrix-table`**: Ensures the table spans the full available width and collapses cell borders cleanly (`border-collapse: collapse`).
+* **`.matrix-col-header, .matrix-row-header, .matrix-cell`**: Applies subtle, controlled internal spacing (`padding`) around the text and symbols.
+* **`.matrix-col-header, .matrix-row-header`**: Reduces the font size of the column and row headers (`0.75em`), allowing longer names like *Customer experience management (CXM)* to remain horizontally readable without making the table unnecessarily wide.</documentation>
+        <property key="Lead" value="When you generate the document with the newly added Capability Matrix, you will notice that the vertical spacing between the rows is quite large. This happens because ArchiFabric wraps the text inside every matrix cell in an HTML `&lt;p>` tag by default, which carries generous standard margins. To create a clean, compact, and readable table, we will once again use the **CSS Artifact**."/>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Table of Content" id="id-f81228df7cab4e88b8a10c3f582f44b1">
+        <child xsi:type="archimate:Group" id="id-c93b1088c895469382157d55c0a0adce" name="Document" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+          <bounds x="420" y="36" width="400" height="553"/>
+          <feature name="labelExpression" value="My First Document"/>
+          <feature name="lineAlpha" value="64"/>
+          <child xsi:type="archimate:Group" id="id-49bcfe17eace4b68a64f603327fe3009" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="24" width="400" height="49"/>
+            <feature name="labelExpression" value="Hello World!"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>**Welcome** to our first ArchiFabric document. This section demonstrates how a _Label Expression_ creates a header, while this text is placed directly beneath it.</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-8a655083457b4dbbbfae21924469b6fc" fontColor="#77767b" alpha="64" model="id-60b077d687d74c32ab234026fe5d1347">
+            <bounds y="144" width="110" height="35"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-3ded624152a04649b21bdc181ab39baa" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+            <bounds x="109" y="144" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-837a3d44c0a344d485f171b16778af27" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="192" width="400" height="85"/>
+            <feature name="labelExpression" value="Value Streams"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-225a7ae2c9f4488f925775affbc11838" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+              <bounds x="109" y="36" width="291" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-131f9c49a80142788cda8c89096a6a56" fontColor="#77767b" alpha="64" model="id-1acc7ae30dac42faa09dc5bc0f0443c6">
+              <bounds y="36" width="110" height="35"/>
+            </child>
+            <documentation>${set:Leads:Customer}</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-c12f4262244743d1978fbba3e58ef565" fontColor="#77767b" alpha="64" model="id-52b98cde381e4852a826666152ec7cbb">
+            <bounds y="288" width="110" height="35"/>
+            <feature name="labelExpression" value="Business Impact Analysis Artifact"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-32de88a70ecf4b1b84722d32cece0af1" fontColor="#77767b" alpha="64" model="id-e6e5bd385f804fbe93dc1967f1c918e9">
+            <bounds x="109" y="288" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-7e6702fd03e94dcaadd87aeefed6c6f6" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="336" width="400" height="73"/>
+            <feature name="labelExpression" value="Capability Realization"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-6d45e915d7634a66a6d9171a5e8e0b9b" fontColor="#77767b" alpha="64" model="id-09310b7f40d040d9aa31a4880887774c">
+              <bounds y="24" width="110" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-dc4bcb913e6647e596c9be3a1e35f569" fontColor="#77767b" alpha="64" model="id-db2218a2b90e4f359443e80f14325e52">
+              <bounds x="108" y="24" width="291" height="35"/>
+            </child>
+          </child>
+          <child xsi:type="archimate:Group" id="id-40728c8383ba4da2b0b66827a4ba4807" name="CSS" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="420" width="400" height="85"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>.catalog-cell p {
+    margin-top: 0;
+    margin-bottom: 0;
+}</documentation>
+          </child>
+          <child xsi:type="archimate:Group" id="id-7037507a80c3487e873ac54b14547af8" name="TOC" targetConnections="id-4933043e5ccb40999f784c3f388cc7bf" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#000000" textAlignment="1">
+            <bounds y="84" width="400" height="49"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>**Welcome** to our first ArchiFabric document. This section demonstrates how a _Label Expression_ creates a header, while this text is placed directly beneath it.</documentation>
+          </child>
+        </child>
+        <child xsi:type="archimate:Note" id="id-9881ba414ef643f78b13fee444b67711" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="36" y="120" width="284" height="49"/>
+          <feature name="lineStyle" value="3"/>
+          <sourceConnection id="id-4933043e5ccb40999f784c3f388cc7bf" lineWidth="2" lineColor="#1a5fb4" source="id-9881ba414ef643f78b13fee444b67711" target="id-7037507a80c3487e873ac54b14547af8" type="1"/>
+        </child>
+        <child xsi:type="archimate:Note" id="id-d66249160382421e966f12bc2bd2d125" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="2">
+          <bounds x="40" y="132" width="120" height="25"/>
+          <content>Name:</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-ff51011ed46d43338a7326f2d4ff0267" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
+          <bounds x="160" y="132" width="156" height="25"/>
+          <content>TOC</content>
+        </child>
+        <documentation>With the **TOC Artifact** (Table of Contents), ArchiFabric generates this overview automatically. A key advantage is that you have complete control over where the table of contents appears in your document—whether at the very beginning, after a preface, or, as in this example, directly following the `Hello World!` section.
+
+**Follow these steps to add a table of contents:**
+
+1. Open the view of your main document (`My First Document`).
+2. **Add the TOC Artifact:** Drag a new `Group` element into your document structure and place it directly below the `Hello World!` section (above the `View Artifact`).
+3. **Configure the Name:** In the *Properties* panel, set the *Name* of this group to `TOC`.
 4. **Generate the Output:** Save the view and run the ArchiFabric script again.
 
-The resulting PDF document is now enriched with a new chapter. ArchiFabric reads the linked assessment and automatically generates the title and its corresponding documentation, immediately followed by the dynamically built table that neatly and structurally displays the expected impact (strength) per capability.</documentation>
-        <property key="Lead" value="Now that the `Business Impact Analysis Artifact` (Model Structure) and the Business Impact Analysis view (Target Structure) are ready, we can combine them in the main document. This process follows the same intuitive drag-and-drop principle as in the previous chapters."/>
+When you open the generated PDF, you will see that ArchiFabric has inserted a structured list at the chosen position, complete with clickable links to all chapters and sections in your document. Both static section headings (such as *Hello World!*, *Value Streams*, and *Capability Realization*) and dynamically generated headings (such as *Deliver Customer Value* and *Adopting AI*) are automatically included.</documentation>
+        <property key="Lead" value="For comprehensive architecture documents, a clear table of contents is essential to help readers navigate the report quickly."/>
+      </element>
+      <element xsi:type="archimate:ArchimateDiagramModel" name="Styling Headers &amp; Table of Content" id="id-cc25b63b702c48e68bbed6cec97a8685">
+        <child xsi:type="archimate:Group" id="id-508133466a0042b695374b4f3edab3ce" name="Document" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+          <bounds x="420" y="36" width="400" height="553"/>
+          <feature name="labelExpression" value="My First Document"/>
+          <feature name="lineAlpha" value="64"/>
+          <child xsi:type="archimate:Group" id="id-39ee25d7c7da4d96afab39f063550cd0" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="24" width="400" height="49"/>
+            <feature name="labelExpression" value="Hello World!"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>**Welcome** to our first ArchiFabric document. This section demonstrates how a _Label Expression_ creates a header, while this text is placed directly beneath it.</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-695ffa76d9244dfba1e79be9b725baba" fontColor="#77767b" alpha="64" model="id-60b077d687d74c32ab234026fe5d1347">
+            <bounds y="144" width="110" height="35"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-dc3c5eee37114903ad9281843882d163" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+            <bounds x="109" y="144" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-ebb5309c4b66483b81c03f45a0b97dd3" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="192" width="400" height="85"/>
+            <feature name="labelExpression" value="Value Streams"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-b2e21aaa6fe3461989038138781bde9d" fontColor="#77767b" alpha="64" model="id-880ac917a3a24c42ae40ceb269ad1882">
+              <bounds x="109" y="36" width="291" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-53643d59dc4f4fc589cb39ac38a16df4" fontColor="#77767b" alpha="64" model="id-1acc7ae30dac42faa09dc5bc0f0443c6">
+              <bounds y="36" width="110" height="35"/>
+            </child>
+            <documentation>${set:Leads:Customer}</documentation>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-89a1fb7542284fb0888c45e5674fae54" fontColor="#77767b" alpha="64" model="id-52b98cde381e4852a826666152ec7cbb">
+            <bounds y="288" width="110" height="35"/>
+            <feature name="labelExpression" value="Business Impact Analysis Artifact"/>
+          </child>
+          <child xsi:type="archimate:DiagramModelReference" id="id-0a9c43830f4b4878ad692e0d501707ec" fontColor="#77767b" alpha="64" model="id-e6e5bd385f804fbe93dc1967f1c918e9">
+            <bounds x="109" y="288" width="291" height="35"/>
+          </child>
+          <child xsi:type="archimate:Group" id="id-57b593ca12db46c780de49bb985d9216" name="Section" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="336" width="400" height="73"/>
+            <feature name="labelExpression" value="Capability Realization"/>
+            <feature name="lineAlpha" value="64"/>
+            <child xsi:type="archimate:DiagramModelReference" id="id-05601fc3823a430bac9a4861a1d7b8d0" fontColor="#77767b" alpha="64" model="id-09310b7f40d040d9aa31a4880887774c">
+              <bounds y="24" width="110" height="35"/>
+            </child>
+            <child xsi:type="archimate:DiagramModelReference" id="id-4c11ac91158243a5990d9e2adf919731" fontColor="#77767b" alpha="64" model="id-db2218a2b90e4f359443e80f14325e52">
+              <bounds x="108" y="24" width="291" height="35"/>
+            </child>
+          </child>
+          <child xsi:type="archimate:Group" id="id-841a13bb74a3407aad7a585f4fec98fc" name="CSS" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#77767b" textAlignment="1" alpha="64">
+            <bounds y="420" width="400" height="85"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>.catalog-cell p {
+    margin-top: 0;
+    margin-bottom: 0;
+}</documentation>
+          </child>
+          <child xsi:type="archimate:Group" id="id-7bfc6a79848345b39f3b527cc7cc4be9" name="TOC" targetConnections="id-22d671ffa2954fc78fe7013e24788e03 id-8d9e4ad76644454cb8c26a4b9498c354" font="1|Noto Sans|9.0|0|GTK|1|" fontColor="#000000" textAlignment="1">
+            <bounds y="84" width="400" height="49"/>
+            <feature name="lineAlpha" value="64"/>
+            <documentation>**Welcome** to our first ArchiFabric document. This section demonstrates how a _Label Expression_ creates a header, while this text is placed directly beneath it.</documentation>
+          </child>
+        </child>
+        <child xsi:type="archimate:Note" id="id-95a424a0bc624caf95004a23b5995d69" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="36" y="156" width="284" height="313"/>
+          <feature name="lineStyle" value="3"/>
+          <sourceConnection id="id-8d9e4ad76644454cb8c26a4b9498c354" lineWidth="2" lineColor="#1a5fb4" source="id-95a424a0bc624caf95004a23b5995d69" target="id-7bfc6a79848345b39f3b527cc7cc4be9" type="1">
+            <bendpoint startX="206" startY="-36" endX="-236" endY="132"/>
+            <bendpoint startX="206" startY="-156" endX="-236" endY="12"/>
+          </sourceConnection>
+        </child>
+        <child xsi:type="archimate:Note" id="id-36bea61c796f42c9b2657799d295b2a1" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="2">
+          <bounds x="40" y="168" width="120" height="25"/>
+          <content>Documentation:</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-18173c0226e5418992ced38dd4fb5138" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
+          <bounds x="160" y="168" width="156" height="289"/>
+        </child>
+        <child xsi:type="archimate:Note" id="id-0fc2ba03de274cefa92341e37e4c0d95" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" fillColor="#f6f5f4" alpha="64" borderType="1">
+          <bounds x="36" y="96" width="284" height="49"/>
+          <feature name="lineStyle" value="3"/>
+          <sourceConnection id="id-22d671ffa2954fc78fe7013e24788e03" lineWidth="2" lineColor="#1a5fb4" source="id-0fc2ba03de274cefa92341e37e4c0d95" target="id-7bfc6a79848345b39f3b527cc7cc4be9" type="1"/>
+        </child>
+        <child xsi:type="archimate:Note" id="id-6ddfdf6d77eb413280a24308f5e80bac" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" alpha="0" borderType="2">
+          <bounds x="40" y="108" width="120" height="25"/>
+          <content>Name:</content>
+        </child>
+        <child xsi:type="archimate:Note" id="id-75e3d06c47df4999a1439744a387a7e2" font="1|Noto Sans|9.0|0|GTK|1|" textAlignment="1" borderType="1">
+          <bounds x="160" y="108" width="156" height="25"/>
+          <content>TOC</content>
+        </child>
+        <documentation>In an earlier chapter, we placed a CSS Artifact directly inside a specific template. However, ArchiFabric gives you the flexibility to add a CSS Artifact **anywhere** in your document structure—for example, directly inside your main document (`My First Document`), right below the `Capability Realization` section.
+
+**A note on positioning:** Because all CSS Artifacts are ultimately combined into the document's stylesheet (and CSS follows the *cascading* principle, meaning later rules can override earlier ones), it is important to position your CSS Artifacts carefully and consistently. As a best practice, place global styles centrally (such as at the top or bottom of your main document) and keep template-specific styles inside their respective artifacts to maintain a clear overview.
+
+**Follow these steps to make the Matrix more compact:**
+
+1. Open the view of your main document (`My First Document`).
+2. **Add the CSS Artifact:** Drag a new `Group` element to the bottom of your document structure, directly below the `Capability Realization` section.
+3. **Configure the Name:** In the *Properties* panel, set the *Name* of this group to `CSS`.
+4. **Add the CSS Rules:** In the *Documentation* field of the CSS Artifact, add the following code:
+
+```css
+.matrix-table p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.matrix-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.matrix-col-header,
+.matrix-row-header,
+.matrix-cell {
+    padding: 4px 8px;
+}
+
+.matrix-col-header,
+.matrix-row-header {
+    font-size: 0.75em;
+}
+
+```
+
+5. **Generate the Output:** Save the view and run the ArchiFabric script again.
+
+**What do these rules do?**
+
+* **`.matrix-table p`**: Removes the default top and bottom margins of all paragraphs inside the matrix, eliminating the excessive vertical whitespace between rows.
+* **`.matrix-table`**: Ensures the table spans the full available width and collapses cell borders cleanly (`border-collapse: collapse`).
+* **`.matrix-col-header, .matrix-row-header, .matrix-cell`**: Applies subtle, controlled internal spacing (`padding`) around the text and symbols.
+* **`.matrix-col-header, .matrix-row-header`**: Reduces the font size of the column and row headers (`0.75em`), allowing longer names like *Customer experience management (CXM)* to remain horizontally readable without making the table unnecessarily wide.</documentation>
+        <property key="Lead" value="When you generate the document with the newly added Capability Matrix, you will notice that the vertical spacing between the rows is quite large. This happens because ArchiFabric wraps the text inside every matrix cell in an HTML `&lt;p>` tag by default, which carries generous standard margins. To create a clean, compact, and readable table, we will once again use the **CSS Artifact**."/>
       </element>
     </folder>
     <folder name="Dynamic Label Expressions" id="id-b84260a05dc64bd490c7812b5317608a">
